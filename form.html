@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação Física</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 align="center">AVALIAÇÃO FÍSICA RELACIONADA À SAÚDE</h1>
+    <!--estou botando a página a ser redirecionada como planilha.php apenas como placeholder para a página que o abraão vai tomar conta--> 
+    <form action="php\insere.php" method="post" accept-charset="UTF-8">
+        <div class="forms">
+        Nome: <input type="text" name="nome"> &nbsp &nbsp
+        RM: <input type="number" name="rm"> <br>
+        Idade:  <input type="number" name="idade" max="99">  &nbsp &nbsp
+        Sexo: <input type="radio" name="sex" value="M"> Masculino <input type="radio" name="sex" value="F"> Feminino &nbsp &nbsp
+        Data: <input type="date" name="data"><br><br>
+        Série: <input type="text" name="serie"> &nbsp &nbsp
+        Frequência Cardíaca: <input type="number" name="FC">  &nbsp &nbsp &nbsp <br> Pressão Arterial: <input type="number" name="PA">
+
+        <h1 align="center">ANAMNESE</h1>
+        <!--estou com preguiça de separar as divs em caixinhas que nem no docs, vai yaoi, eu confio em vc!!-->
+        <label>Histórico Pessoal: </label><br>
+        Doenças de Coração <input type="radio" name="doecorP" value="Sim"> Sim <input type="radio" name="doecorP" value="Não"> Não <br>
+        Hipertensão <input type="radio" name="hiptenP" value="Sim"> Sim <input type="radio" name="hiptenP" value="Não"> Não <br>
+        Dores Articulares <input type="radio" name="dorartP" value="Sim"> Sim <input type="radio" name="dorartP" value="Não"> Não <br>
+        Dores na Coluna <input type="radio" name="doecolP" value="Sim"> Sim <input type="radio" name="doecolP" value="Não"> Não <br>
+        Fraturas <input type="radio" name="frat" value="Sim"> Sim <input type="radio" name="frat" value="Não"> Não <br><br>
+        <!--as informações do histórico familiar e pessoal são as mesmas, então eu as classifiquei P = Pessoal e F = Familiar-->
+        <label>Histórico Familiar: </label><br>
+        Doenças de Coração <input type="radio" name="doecorF" value="Sim"> Sim <input type="radio" name="doecorF" value="Não"> Não <br>
+        Hipertensão <input type="radio" name="hiptenF" value="Sim"> Sim <input type="radio" name="hiptenF" value="Não"> Não <br>
+        Dores Articulares <input type="radio" name="dorartF" value="Sim"> Sim <input type="radio" name="dorartF" value="Não"> Não <br>
+        Dores na Coluna <input type="radio" name="doecolF" value="Sim"> Sim <input type="radio" name="doecolF" value="Não"> Não <br><br>
+        <!--caso não praticar atividades físicas, poderá apenas ignorar a última pergunta.-->
+        <label>Hábitos: </label><br>
+        Fumante <input type="radio" name="fuma" value="Sim"> Sim <input type="radio" name="fuma" value="Não"> Não <br>
+        Ex-Fumante <input type="radio" name="Xfuma" value="Sim"> Sim <input type="radio" name="Xfuma" value="Não"> Não <br>
+        Pratica Atividades Físicas <input type="radio" name="prat" value="Sim"> Sim <input type="radio" name="prat" value="Não"> Não <br>
+        ^ Quais? <input type="text" name="ativs"><br><br>
+
+        <label>IMC: Índice de Massa Corporal:</label> Indica se você está acima do peso, se está obeso, ou abaixo do peso ideal considerável saudável. <br>
+        Peso: <input type="number" name="kg">KG / Altura: <input type="number" name="cmh">CM <br><br>
+        <!--O peso será arredondado, pois não dá pra botar número decimal no input number. A altura está em CM pois é normal, mas lembre-se que IMC é peso/altura²-->
+
+        <label>RCQ: Relação Cintura/Quadril:</label> O índice obtido pela divisão da medida da cintura pela medida do quadril, proporcionando uma informação referente ao acumulo
+        de gordura subcutânea na região do tronco. Estudos indicam que o acumulo de gordura nessa região aumentam os riscos de doenças cardíacas. <br>
+        Cintura: <input type="number" name="cmc">CM / Quadril: <input type="number" name="cmq">CM <br><br>
+        <!--vc pode ter notado que tem três inputs com centimetro, então representei cada com seus respectivos valores (h = altura, c = cintura, q = quadril)-->
+
+        <h1 align="center">AVALIAÇÃO DA APTIDÃO FÍSICA</h1>
+        <label>Teste de flexibilidade:</label> Este teste permite avaliar a flexibilidade da musculatura posterior do tronco e dos membros inferiores.
+        Para obter uma melhor flexibilidade, é necessário realizar exercícios adequados. No entanto, alongamentos são necessários antes e depois de 
+        qualquer atividade física, agindo como preventivos de lesões ou dores advindas da atividade. <br>
+        1a tentativa: <input type="number" name="tnt1"> cm <br>
+        2a tentativa: <input type="number" name="tnt2"> cm <br><br>
+        <!--não faço a menor ideia do que é a tentativa, pois o documento não explicou, mas tá aí.-->
+
+        <label>MEMBROS INFERIORES</label><br>
+        TESTE DE IMPULSÃO HORIZONTAL: <input type="number" name="tih"> cm <br>
+        Objetivo: Avaliar a potência dos membros inferiores no plano horizontal. <br><br>
+
+        TESTE DE IMPULSÃO VERTICAL: <input type="number" name="tiv"> cm <br>
+        Objetivo: Avaliar a potência dos membros inferiores no plano vertical. <br><br>
+
+        <label>TESTE DE FORÇA TRONCO-ABDOMINAL:</label> Visa avaliar a força e resistência dos músculos abdominais. A musculatura abdominal é
+        responsável pela manutenção de nossa postura. Alterações no padrão de força e resistência da musculatura abdominal podem prejudicar a 
+        postura do indivíduo, facilitando o aparecimento de eventuais problemad posturais e dores associadas. <br><br>
+
+        Abdominais por minuto: <input type="number" name="apm"> <br><br>
+
+        <label>TESTE DE FORÇA DOS MEMBROS SUPERIORES:</label> Visa avaliar a parte superior do tronco e braços. É uma medida indireta de força 
+        e resistência de membros superiores e parâmetro de comparação entre diferentes etapas de seu programa de atividade física. <br><br>
+
+        Flexões por minuto: <input type="number" name="fpm"> <br><br>
+        <input type="submit" value="enviar" name="btn-gerar">
+    </div>
+    </form>
+</body>
+</html>

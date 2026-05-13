@@ -1,0 +1,11 @@
+{
+    "name": "lenovo/pdf",
+    "autoload": {
+        "psr-4": {
+            "Lenovo\\Pdf\\": "src/"
+        }
+    },
+    "require": {
+        "dompdf/dompdf": "^3.1"
+    }
+}
